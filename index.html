@@ -57,11 +57,20 @@ body.dark { background: #121212; }
     <p><a href="https://github.com/nareshsamant11-arch">My GitHub</a></p>
   </div>
 
-</body><script>
+</body>
+<script>
+  <script>
   const btn = document.getElementById("themeBtn");
 
   btn.addEventListener("click", function () {
     document.body.classList.toggle("dark");
+
+    if (document.body.classList.contains("dark")) {
+      btn.textContent = "☀️ Light mode";
+    } else {
+      btn.textContent = "🌙 Dark mode";
+    }
   });
+</script>
 </script>
 </html>
