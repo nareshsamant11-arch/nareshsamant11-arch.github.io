@@ -10,19 +10,45 @@
       font-family: Arial, sans-serif;
       background-color: #f2f0f8;
       text-align: center;
-      padding: 40px;
+      padding: 20px;
     }
-    h1 { color: hsla(325, 76%, 48%, 0.977); }
-    p  { font-size: 20px; color: #333; }
+    .card {
+      max-width: 400px;
+      margin: 40px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 16px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    }
+    h1 { color: #c01d73; }
+    p  { color: #333; line-height: 1.6; }
+    img {
+      width: 160px;
+      height: 160px;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: top;
+    }
+    a {
+      display: inline-block;
+      padding: 10px 20px;
+      background: #c01d73;
+      color: white;
+      border-radius: 8px;
+      text-decoration: none;
+    }
   </style>
 </head>
 <body>
-  <h1>Naresh!</h1>
-  <p>I'm a BSc CSIT student at FWU, learning web development.</p>
+  <div class="card">
+    <img src="5636.jpg" alt="Naresh">
+    <h1>Naresh Samant</h1>
+    <p>I'm a BSc CSIT student at FWU, learning web development.</p>
 
-<h2>Skills I'm learning</h2>
-<p>HTML, CSS, Git</p>
-  <img src="5636.jpg" alt="Naresh" width="200">
-  <p><a href="https://github.com/nareshsamant11-arch">My GitHub</a></p>
+    <h2>Skills I'm learning</h2>
+    <p>HTML, CSS, Git</p>
+
+    <p><a href="https://github.com/nareshsamant11-arch">My GitHub</a></p>
+  </div>
 </body>
 </html>
