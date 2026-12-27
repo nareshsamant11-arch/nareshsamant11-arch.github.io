@@ -3,66 +3,109 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Naresh Tuition Center</title>
+  <title>Naresh Tuition Center (Sample)</title>
   <style>
-  body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    color: #333;
-    text-align: center;
-  }
-  h1 {
-    background: #c01d73;
-    color: white;
-    margin: 0;
-    padding: 40px 20px 10px;
-  }
-  h1 + p {
-    background: #c01d73;
-    color: white;
-    margin: 0;
-    padding: 0 20px 40px;
-    font-size: 18px;
-  }
-  h2 { color: #c01d73; margin-top: 30px; }
-  ul {
-    list-style: none;
-    padding: 0;
-    max-width: 300px;
-    margin: 0 auto;
-  }
-  li {
-    background: #f7f3fb;
-    padding: 12px;
-    margin-bottom: 8px;
-    border-radius: 8px;
-  }
-  .btn {
-  display: inline-block;
-  padding: 12px 24px;
-  background: #c01d73;
-  color: white;
-  border-radius: 8px;
-  text-decoration: none;
-  font-size: 18px;
-  margin: 10px 0 40px;
-}
-.btn:hover { background: #8f1556; }
-</style>
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #faf8fc;
+      color: #333;
+      text-align: center;
+      line-height: 1.6;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background: white;
+      padding: 12px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    nav a {
+      color: #c01d73;
+      text-decoration: none;
+      margin: 0 10px;
+      font-weight: bold;
+    }
+    header {
+      background: linear-gradient(135deg, #c01d73, #5b2a86);
+      color: white;
+      padding: 60px 20px;
+    }
+    header h1 { margin: 0; font-size: 32px; }
+    section { max-width: 800px; margin: auto; padding: 30px 20px; }
+    h2 { color: #c01d73; }
+    .cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+    }
+    .card {
+      background: white;
+      width: 200px;
+      padding: 20px;
+      border-radius: 14px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+    }
+    table { width: 100%; border-collapse: collapse; background: white; }
+    th, td { border: 1px solid #ddd; padding: 10px; }
+    th { background: #c01d73; color: white; }
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      margin: 8px;
+      border-radius: 30px;
+      background: #c01d73;
+      color: white;
+      text-decoration: none;
+    }
+    .green { background: #1a8f4c; }
+    footer { background: #222; color: #ddd; padding: 20px; }
+    footer a { color: white; }
+  </style>
 </head>
 <body>
-  <h1>Naresh Tuition Center</h1>
-  <p>Quality classes for Class 8 to 12 students.</p>
+  <nav>
+    <a href="#classes">Classes</a>
+    <a href="#time">Time</a>
+    <a href="#contact">Contact</a>
+  </nav>
 
-  <h2>Our Classes</h2>
-  <ul>
-    <li>Science</li>
-    <li>Math</li>
-    <li>English</li>
-  </ul>
+  <header>
+    <h1>Naresh Tuition Center</h1>
+    <p>Quality classes for Class 8 to 12 students.</p>
+    <a class="btn" href="#contact">Join Now</a>
+  </header>
 
-  <h2>Contact</h2>
-  <p>Visit us or call to join.</p>
-<a class="btn" href="tel:+9779848415863">Call Now</a>
+  <section id="classes">
+    <h2>Our Classes</h2>
+    <div class="cards">
+      <div class="card"><h3>🔬 Science</h3><p>Concepts with simple examples.</p></div>
+      <div class="card"><h3>📐 Math</h3><p>Step by step problem practice.</p></div>
+      <div class="card"><h3>📖 English</h3><p>Grammar, reading and writing.</p></div>
+    </div>
+  </section>
+
+  <section id="time">
+    <h2>Class Time (Sample)</h2>
+    <table>
+      <tr><th>Subject</th><th>Time</th></tr>
+      <tr><td>Science</td><td>6:00 - 7:00 AM</td></tr>
+      <tr><td>Math</td><td>7:00 - 8:00 AM</td></tr>
+      <tr><td>English</td><td>4:00 - 5:00 PM</td></tr>
+    </table>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Call or message us to join.</p>
+    <a class="btn" href="tel:+9779848415863">📞 Call Now</a>
+    <a class="btn green" href="https://wa.me/9779848415863">💬 WhatsApp</a>
+  </section>
+
+  <footer>
+    Sample website by <a href="index.html">Naresh Samant</a>
+  </footer>
 </body>
 </html>
